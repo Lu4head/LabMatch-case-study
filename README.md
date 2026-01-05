@@ -23,10 +23,10 @@
 ## 📋 Índice
 
 - [Sobre o Projeto](#-sobre-o-projeto)
+- [Funcionalidades](#-funcionalidades)
 - [Galeria da Aplicação](#-galeria-da-aplicação)
 - [Arquitetura do Sistema](#-arquitetura-do-sistema)
-- [Stack Tecnológica](#️-stack-tecnológica)
-- [Desafios e Soluções](#-desafios-e-soluções)
+- [Tecnologias utilizadas](#-tecnologias-utilizadas)
 - [Autores](#-autores)
 
 ---
@@ -35,7 +35,7 @@
 
 **LabMatch** é uma plataforma de inovação aberta desenvolvida para facilitar conexões estratégicas entre empresas, startups e instituições de pesquisa. 
 
-O projeto foi concebido dentro da disciplina de **Fábrica de Software** do Centro Universitário Barão de Mauá para atender a uma demanda real do **Supera Parque**, um dos principais parques tecnológicos do Brasil.
+O projeto foi concebido dentro da disciplina de **Fábrica de Software IV** do Centro Universitário Barão de Mauá para atender a uma demanda real do **Supera Parque**, um dos principais parques tecnológicos do Brasil.
 
 ### 🎯 O Problema e a Solução
 O ecossistema de inovação precisava de uma maneira eficiente de centralizar "dores" (desafios de empresas) e "remédios" (soluções de startups/pesquisadores). O LabMatch resolve isso permitindo:
@@ -43,6 +43,26 @@ O ecossistema de inovação precisava de uma maneira eficiente de centralizar "d
 - **Empresas:** Cadastram desafios tecnológicos e buscam parceiros.
 - **Solucionadores:** Apresentam suas competências e propõem soluções.
 - **Matchmaking:** O sistema cruza dados para sugerir as conexões ideais.
+
+---
+
+## ✨ Funcionalidades
+
+### Para Empresas com Desafios
+- 📝 Cadastro de desafios tecnológicos
+- 📎 Upload de documentos e anexos
+
+### Para Empresas com Soluções
+- 🎯 Cadastro de soluções
+- 🔎 Busca de desafios compatíveis
+- 🤝 Proposta de parcerias
+
+### Recursos Gerais
+- 🔐 Autenticação e autorização com JWT
+- 👤 Gerenciamento de perfis
+- 📸 Upload de fotos de perfil
+- 🔔 Sistema de notificações
+- 📈 Dashboard com métricas
 
 ---
 
@@ -74,3 +94,93 @@ graph LR
     B --> C[Backend Spring Boot]
     C -- JPA/Hibernate --> D[(Database MySQL)]
     C -- Auth --> E[JWT Security]
+```
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+### Backend
+- **Java 21** - Linguagem de programação
+- **Spring Boot 3.5.5** - Framework principal
+    - Spring Web (REST APIs)
+    - Spring Data JPA (Persistência)
+    - Spring Security (Autenticação/Autorização)
+    - Spring Validation (Validações)
+- **JWT (JSON Web Tokens)** - Autenticação stateless
+- **H2 Database** - Banco de dados em memória (desenvolvimento)
+- **MySQL** - Banco de dados em produção
+- **Lombok** - Redução de código boilerplate
+- **SpringDoc OpenAPI** - Documentação automática da API
+- **Maven** - Gerenciamento de dependências
+
+### Frontend
+- **TypeScript 5.8.3** - Linguagem tipada
+- **React 19.1.1** - Biblioteca UI
+- **Vite 7.1.2** - Build tool e dev server
+- **React Router DOM** - Roteamento
+- **Axios** - Cliente HTTP
+- **React Hook Form** - Gerenciamento de formulários
+- **React Toastify** - Notificações
+- **Lucide React** - Ícones
+- **date-fns** - Manipulação de datas
+- **ESLint** - Linter de código
+
+### DevOps
+- **Docker & Docker Compose** - Containerização
+- **Git** - Controle de versão
+
+---
+
+## 👥 Autores
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="#">
+        <sub><b>Alessandro Junior</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="#">
+        <sub><b>Davi Teixeira Guerra Pereira</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="#">
+        <sub><b>Gustavo Teixeira Duzzi</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Lu4head">
+        <sub><b>Luan Emanuel R. Argentato</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏢 Sobre o Supera Parque
+
+Projeto desenvolvido em parceria com o **[Supera Parque de Inovação e Tecnologia de Ribeirão Preto](https://superaparque.com.br/)**, um dos principais parques tecnológicos do Brasil, que promove a inovação e o empreendedorismo na região.
+
+---
+
+## 📄 Licença
+
+Este projeto está sob desenvolvimento acadêmico. Todos os direitos reservados aos autores e ao Supera Parque.
+
+---
+
+<div align="center">
+
+**Feito com ❤️ para o Supera Parque**
+
+[⬆ Voltar ao topo](#-labmatch--supera-parque)
+
+</div>
+
+
+
+
