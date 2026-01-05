@@ -69,19 +69,25 @@ O ecossistema de inovação precisava de uma maneira eficiente de centralizar "d
 ## 📸 Galeria da Aplicação
 
 *Abaixo estão demonstradas as principais interfaces e fluxos da aplicação desenvolvida.*
+### 1. Painel - Dashboard
+![Home Preview](.github/images/home-page.jpg)
+![Create Challenge Preview](.github/images/new-challenge-page.jpg)
+![Explore Challenges Preview](.github/images/explore-challenges-page.jpg)
+> Criação de desafios e visualização do dashboard.
 
-### 1. Dashboard e Visão Geral
-![Dashboard Preview](https://placehold.co/800x400?text=Inserir+Print+do+Dashboard+Aqui)
-> Visão geral das métricas de desafios e conexões realizadas.
+### 2. Autenticação e Perfil
+![Register Preview](.github/images/sign-up-page.jpg)
+![Login Preview](.github/images/login-page.jpg)
+![Profile Preview](.github/images/profile-page.jpg)
+> Telas de registro, login e gerenciamento de perfil.
 
-### 2. Gestão de Desafios (Empresas)
-![Desafios Preview](https://placehold.co/800x400?text=Inserir+Print+dos+Desafios+Aqui)
-> Interface para cadastro detalhado de demandas tecnológicas com upload de documentos.
+### 3. Detalhes Desafios e gerenciamento de soluções
+![Explore Solutions Preview](.github/images/challenge-view-page.jpg)
+![Challenge Details Preview](.github/images/new-solution-page.jpg)
+![Challenge Details Preview 2](.github/images/new-solution-page-2.jpg)
+![Edit Solution Preview](.github/images/edit-solution-page.jpg)
 
-### 3. Matchmaking e Propostas
-![Match Preview](https://placehold.co/800x400?text=Inserir+Print+de+Match+Aqui)
-> Visualização de soluções compatíveis com os desafios cadastrados.
-
+> Exploração de desafios, detalhes e gerenciamento de soluções propostas.
 ---
 
 ## 🏗️ Arquitetura do Sistema
@@ -137,17 +143,17 @@ graph LR
 <table>
   <tr>
     <td align="center">
-      <a href="#">
+      <a href="https://github.com/Alelix-themage">
         <sub><b>Alessandro Junior</b></sub>
       </a>
     </td>
     <td align="center">
-      <a href="#">
+      <a href="https://github.com/Davuei">
         <sub><b>Davi Teixeira Guerra Pereira</b></sub>
       </a>
     </td>
     <td align="center">
-      <a href="#">
+      <a href="https://github.com/GDuzzi">
         <sub><b>Gustavo Teixeira Duzzi</b></sub>
       </a>
     </td>
